@@ -1,5 +1,7 @@
 # MLOps Microservice Platform (Telemetry Incident Prediction)
 
+[![MLOps Platform CI](https://github.com/DSFKnight/mlops-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/DSFKnight/mlops-platform/actions/workflows/ci.yml)
+
 Прототип распределённой MLOps-платформы на базе микросервисной архитектуры для автоматизации жизненного цикла моделей машинного обучения (обучение, выбор победителя, онлайн-инференс, мониторинг дрейфа данных и замкнутое переобучение).
 
 ## Архитектура
